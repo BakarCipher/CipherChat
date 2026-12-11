@@ -8,6 +8,23 @@ The solution combines a browser-side cryptographic client, a FastAPI relay, and 
 
 The objectives are to enforce an auditable account lifecycle, preserve message confidentiality under an honest relay, maintain live presence and delivery feedback, and demonstrate how application-layer security interacts with database consistency. The scope is online, one-to-one messaging on a local server. Group chat, offline delivery, and a persistent user-facing history view are outside the implemented scope. Peer public keys are accepted from the relay, which limits identity assurance.
 
+## 🖥️ Application Preview
+
+### Employee Interface
+
+![CipherChat Employee Interface](./user-preview.png)
+
+### Administrator Interface
+
+![CipherChat Administrator Interface](./admin-preview.png)
+
+**Connect. Encrypt. Communicate. Protect.**
+
+*BakarCipher CipherChat — Secure Messaging Platform.*
+
+---
+
+
 ## 2. Technologies and tools
 
 | Technology | Purpose in CipherChat |
